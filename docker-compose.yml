@@ -20,9 +20,9 @@ services:
       timeout: 5s
       retries: 5
 
-  # MySQL 9.1
+  # MySQL 8.0
   mysql:
-    image: mysql:9.1
+    image: mysql:8.0
     container_name: db_mysql
     environment:
       MYSQL_ROOT_PASSWORD: rootpass

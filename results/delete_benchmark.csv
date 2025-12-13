@@ -1,0 +1,5 @@
+database,simple,medium,complex
+PostgreSQL,3.05,3.84,3.96
+MySQL,5.37,6.99,7.29
+MongoDB,1.17,5.15,2.78
+CouchDB,133.18,21495.58,13213.00
